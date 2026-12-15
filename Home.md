@@ -4,7 +4,11 @@
 
 On travaille sur l'évolution des goûts musicaux à partir des données d'écoute Spotify. On veut permettre aux utilisateurs de mieux comprendre leurs habitudes et de distinguer les préférences qui durent des phases musicales passagères.
 
-## Notre cadrage
+## Document de cadrage
+
+- [Document de cadrage](Document-de-cadrage) — les six parties demandées.
+
+## Cahier d’avancement
 
 - [01 — Contexte et questions](01-Contexte-et-questions)
 - [02 — Brainstorming et esquisses](02-Brainstorming)
