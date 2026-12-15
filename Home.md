@@ -6,7 +6,7 @@ On travaille sur l'évolution des goûts musicaux à partir des données d'écou
 
 ## Document de cadrage
 
-- [Document de cadrage](Document-de-cadrage) — les six parties demandées.
+- [Document de cadrage](Document-de-cadrage)
 
 ## Cahier d’avancement
 
