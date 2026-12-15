@@ -23,6 +23,7 @@ Ces trois tâches sont liées : on commence par observer l'ensemble, puis on se 
 | Source | Intérêt | Limites |
 | --- | --- | --- |
 | [Export des données personnelles Spotify](https://support.spotify.com/ee-en/article/understanding-your-data/) — historique étendu de préférence | Date/heure, artiste, morceau et durée d'écoute. C'est la source principale pour construire la heatmap. | Les exports sont fournis en JSON et leur contenu dépend du type d'export. Il faut vérifier la période réellement couverte et les champs disponibles. Les écoutes ne donnent pas directement une mesure de l'appréciation. |
+| [Spotify Data Analysis — Jashpatil27](https://github.com/Jashpatil27/Spotify-Data-analysis) | Le dépôt contient un CSV nettoyé à partir d’un historique Spotify et constitue une piste de jeu de données de secours. | Il s’agit des écoutes d’une autre personne et non des nôtres. Il faut vérifier les colonnes, la couverture temporelle et les conditions de réutilisation avant de l’utiliser. |
 | [Spotify Web API](https://developer.spotify.com/documentation/web-api) — enrichissement éventuel | Pourrait permettre d'ajouter des informations sur les morceaux ou les artistes, selon les champs et accès disponibles. | Nécessite un accès à l'API ; les métadonnées et les droits d'accès ne sont pas garantis. On ne rend pas le projet dépendant de cette source. |
 
 Notre tableau de données initial :
@@ -31,11 +32,11 @@ Notre tableau de données initial :
 
 On prévoit de partir d'un export réel, de vérifier les champs, de retirer les entrées non musicales et de convertir les durées en minutes. L'unité de départ est une écoute. Pour la heatmap, on regroupe les écoutes par artiste et par mois : chaque case représente la somme des durées écoutées. On peut aussi calculer le nombre de mois actifs, le temps total et les morceaux les plus écoutés. On fera attention à ne pas confondre une période non couverte par l'export avec un mois sans écoute.
 
-Si on arrive à récupérer des métadonnées supplémentaires, on pourra faire un rapprochement avec les identifiants Spotify des morceaux lorsqu'ils existent dans l'export. Ce n'est pas nécessaire pour la première version. Si l'historique étendu n'est pas disponible, on commencera avec l'export standard sur la période disponible ; à défaut, un petit jeu fictif clairement indiqué permettra de développer et tester la visualisation. On ne présentera pas des données fictives comme de vraies écoutes. Les exports personnels bruts ne seront pas publiés sur le dépôt.
+Si on arrive à récupérer des métadonnées supplémentaires, on pourra faire un rapprochement avec les identifiants Spotify des morceaux lorsqu'ils existent dans l'export. Ce n'est pas nécessaire pour la première version. Si l'historique étendu n'est pas disponible, on commencera avec l'export standard sur la période disponible ; on pourra aussi étudier le CSV public identifié sur Grist si ses conditions de réutilisation le permettent. À défaut, un petit jeu fictif clairement indiqué permettra de développer et tester la visualisation. On ne présentera pas des données fictives comme de vraies écoutes. Les exports personnels bruts ne seront pas publiés sur le dépôt.
 
 ## 4. Travaux connexes et inspirations
 
-On reprend les trois projets qui nous avaient intéressés pendant la recherche du sujet.
+On reprend les projets qui nous avaient intéressés pendant la recherche du sujet, ainsi que les références renseignées sur Grist.
 
 ### Spotify Data Visualization Project — Centrale Lyon (2021)
 
@@ -60,6 +61,12 @@ On trouve le lien entre les graphiques intéressant, surtout le filtrage tempore
 Ce projet utilise l'historique étendu Spotify et propose plusieurs tableaux de bord Tableau sur les tendances d'écoute, les artistes, les morceaux passés et les sessions. Le dépôt présente une démonstration sur dix ans d'historique.
 
 Son point fort est d'utiliser les événements d'écoute réels et de permettre de regarder différents aspects des habitudes. Pour notre projet, on veut éviter de multiplier les tableaux de bord : on préfère une vue principale centrée sur la régularité et l'évolution des artistes, complétée par un détail au clic.
+
+### mystats.music — When you listen
+
+[Démo des habitudes d'écoute](https://mystats.music/stats-preview/habits)
+
+On avait également renseigné ce projet dans la feuille de suivi. Il montre notamment une heatmap jour × heure et des statistiques par mois. La démo utilise un historique fictif, ce qui permet de tester l'interface sans exposer de données personnelles. On retient la lecture rapide par couleur et l'idée de laisser l'utilisateur explorer ses propres données. En revanche, la vue sur les habitudes horaires ne montre pas directement si un même artiste revient régulièrement au fil des mois : c'est ce qu'on souhaite mettre au centre de notre heatmap.
 
 ## 5. Organisation du binôme
 
