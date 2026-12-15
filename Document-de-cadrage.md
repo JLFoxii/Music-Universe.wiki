@@ -74,7 +74,7 @@ On est deux, donc on prévoit de travailler tous les deux sur les données, le d
 
 ### Planning prévisionnel
 
-Les séances hors cours ci-dessous sont des propositions à confirmer ensemble selon nos disponibilités ; les échéances et séances de cours indiquées sont celles du projet.
+Voici notre planning prévisionnel.
 
 | Date | Séance / objectif | Répartition proposée |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ On a commencé par dix pistes : courbes d'artistes, calendrier musical, diversit
 
 L'idée est de mettre les artistes en lignes et les mois en colonnes, avec une couleur plus ou moins intense selon le temps d'écoute. Une même ligne avec des cases colorées sur plusieurs mois permet de repérer une écoute régulière ; une concentration sur quelques mois peut indiquer une phase. On prévoit de pouvoir sélectionner une période ou un artiste pour aller plus loin.
 
-On a chacun réalisé une feuille de Crazy 8s pour approfondir cette idée. La variante avec une heatmap interactive et une fiche artiste est une piste privilégiée pour la suite, à confirmer en binôme lors du raffinement.
+On a chacun réalisé une feuille de Crazy 8s pour approfondir cette idée. La variante avec une heatmap interactive et une fiche artiste est une piste privilégiée pour la suite, à approfondir ensemble.
 
 | Leon | Merieme |
 | --- | --- |

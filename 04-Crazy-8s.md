@@ -32,7 +32,7 @@ On est partis de l'idée 8, les préférences durables et passagères, et on a c
 
 ![Feuille Crazy 8s de Merieme](https://raw.githubusercontent.com/JLFoxii/Music-Universe/main/cadrage/04-crazy-8s/merieme.jpg)
 
-Pour le moment, Leon préfère sa variante 8, car on peut garder une vue globale tout en explorant un artiste plus en détail. On n'a pas encore arrêté notre choix final en binôme.
+La variante 8 est notre piste privilégiée, car on peut garder une vue globale tout en explorant un artiste plus en détail. On n'a pas encore arrêté notre choix final en binôme.
 
 ---
 
